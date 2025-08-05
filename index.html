@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi Aplicación</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-100 min-h-screen">
+    <div class="container mx-auto px-4 py-8">
+        <div class="bg-white rounded-lg shadow-md p-6 max-w-md mx-auto">
+            <h1 class="text-2xl font-bold mb-4 text-center">Contador Simple</h1>
+            <div class="text-center">
+                <div id="counter" class="text-4xl font-bold mb-4">0</div>
+                <div class="space-x-2">
+                    <button id="decrease" class="bg-red-500 hover:bg-red-600 text-white px-4 py-2 rounded">
+                        -
+                    </button>
+                    <button id="increase" class="bg-blue-500 hover:bg-blue-600 text-white px-4 py-2 rounded">
+                        +
+                    </button>
+                    <button id="reset" class="bg-gray-500 hover:bg-gray-600 text-white px-4 py-2 rounded">
+                        Reset
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
